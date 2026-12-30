@@ -4,7 +4,7 @@ A concept improvement for [cynbit.in/website-development](https://cynbit.in/webs
 
 Independent internship assessment work, not an official Cynbit product.
 
-- Live demo: _add your Vercel URL_
+- Live demo: https://cynbit-quote-builder.vercel.app
 - Technical report: [docs/REPORT.md](docs/REPORT.md)
 
 ![Prototype](docs/prototype.png)
